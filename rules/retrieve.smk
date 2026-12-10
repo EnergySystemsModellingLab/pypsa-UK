@@ -1362,7 +1362,7 @@ if (OSM_BOUNDARIES_DATASET := dataset_version("osm_boundaries"))["source"] in [
     rule retrieve_osm_boundaries:
         """Downloads OSM administrative boundaries for one country via the Overpass API."""
         output:
-            json=f"{OSM_BOUNDARIES_DATASET['folder']}/{country}_adm1.json",
+            json=f"{OSM_BOUNDARIES_DATASET['folder']}/{{country}}_adm1.json",
         log:
             "logs/retrieve_osm_boundaries_{country}_adm1.log",
         threads: 1
