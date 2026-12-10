@@ -17,16 +17,202 @@ remote:
 # docs in https://pypsa-eur.readthedocs.io/en/latest/configuration.html#run
 run:
   prefix: "pypsa-uk"
-  name: "all" # scenario name
+  name: ""
   scenarios:
-    enable: true
+    enable: false
     file: config/scenarios.yaml
   disable_progressbar: false
   shared_resources:
     policy: false
     exclude: []
-  shared_cutouts: true # <------- true, unless weather years are different between runs
+  shared_cutouts: true
   use_shadow_directory: true
+  default_target_rule: all
+
+# docs in https://pypsa-eur.readthedocs.io/en/latest/configuration.html#data
+data:
+  version_files:
+  - data/versions.csv
+  aquifer_data:
+    source: primary
+    version: "latest"
+  attributed_ports:
+    source: primary
+    version: "latest"
+  bfs_gdp_and_population:
+    source: primary
+    version: "latest"
+  bfs_road_vehicle_stock:
+    source: primary
+    version: "latest"
+  bidding_zones_electricitymaps:
+    source: primary
+    version: "latest"
+  bidding_zones_entsoepy:
+    source: primary
+    version: "latest"
+  co2stop:
+    source: primary
+    version: "latest"
+  copernicus_land_cover:
+    source: primary
+    version: "latest"
+  corine:
+    source: archive
+    version: "latest"
+  costs:
+    source: primary
+    version: "latest"
+  country_hdd:
+    source: build
+    version: "latest"
+  country_runoff:
+    source: build
+    version: "latest"
+  cutout:
+    source: archive
+    version: "latest"
+  desnz_electricity_consumption:
+    source: primary
+    version: "latest"
+  dh_areas:
+    source: primary
+    version: "latest"
+  eez:
+    source: primary
+    version: "latest"
+  emobility:
+    source: primary
+    version: "latest"
+  enspreso_biomass:
+    source: primary
+    version: "latest"
+  entsoe_electricity_demand:
+    source: build
+    version: "latest"
+  eu_nuts2013:
+    source: primary
+    version: "latest"
+  eu_nuts2021:
+    source: primary
+    version: "latest"
+  eurostat_balances:
+    source: primary
+    version: "latest"
+  eurostat_household_balances:
+    source: primary
+    version: "latest"
+  gdp_per_capita:
+    source: primary
+    version: "latest"
+  gebco:
+    source: primary
+    version: "latest"
+  gem_europe_gas_tracker:
+    source: primary
+    version: "latest"
+  gem_gcct:
+    source: primary
+    version: "latest"
+  gem_gspt:
+    source: primary
+    version: "latest"
+  geothermal_heat_utilisation_potentials:
+    source: primary
+    version: "latest"
+  ghg_emissions:
+    source: primary
+    version: "latest"
+  h2_salt_caverns:
+    source: primary
+    version: "latest"
+  hotmaps_industrial_sites:
+    source: archive
+    version: "latest"
+  instrat_co2_prices:
+    source: primary
+    version: "latest"
+  jrc_ardeco:
+    source: primary
+    version: "latest"
+  jrc_energy_atlas:
+    source: primary
+    version: "latest"
+  jrc_idees:
+    source: primary
+    version: "latest"
+  lau_regions:
+    source: primary
+    version: "latest"
+  luisa_land_cover:
+    source: primary
+    version: "latest"
+  mobility_profiles:
+    source: build
+    version: "latest"
+  natura:
+    source: build
+    version: "latest"
+  neso_electricity_demand:
+    source: build
+    version: "latest"
+  nitrogen_statistics:
+    source: primary
+    version: "latest"
+  nuts3_population:
+    source: primary
+    version: "latest"
+  ons_lad:
+    source: primary
+    version: "latest"
+  opsd_electricity_demand:
+    source: build
+    version: "latest"
+  osm:
+    source: build
+    version: "latest"
+  osm_boundaries:
+    source: primary
+    version: "latest"
+  population_count:
+    source: primary
+    version: "latest"
+  powerplants:
+    source: primary
+    version: "latest"
+  scigrid_gas:
+    source: primary
+    version: "latest"
+  seawater_temperature:
+    source: primary
+    version: "latest"
+  ship_raster:
+    source: primary
+    version: "latest"
+  swiss_energy_balances:
+    source: primary
+    version: "latest"
+  synthetic_electricity_demand:
+    source: primary
+    version: "latest"
+  tabula_calculator:
+    source: primary
+    version: "latest"
+  tyndp:
+    source: primary
+    version: "latest"
+  wdpa:
+    source: primary
+    version: "latest"
+  wdpa_marine:
+    source: primary
+    version: "latest"
+  worldbank_commodity_prices:
+    source: primary
+    version: "latest"
+  worldbank_urban_population:
+    source: archive
+    version: "latest"
 
 # docs in https://pypsa-eur.readthedocs.io/en/latest/configuration.html#foresight
 foresight: myopic
