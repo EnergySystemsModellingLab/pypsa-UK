@@ -125,6 +125,7 @@ plotting:
       branch_sizes:
       - 100
       - 20
+      branch_color: "#70af1d"
     gas:
       unit: TWh
       unit_conversion: 1_000_000
@@ -141,6 +142,7 @@ plotting:
       branch_sizes:
       - 100
       - 50
+      branch_color: "#e05b09"
     H2:
       unit: TWh
       unit_conversion: 1_000_000
@@ -157,6 +159,7 @@ plotting:
       branch_sizes:
       - 40
       - 20
+      branch_color: "#bf13a0"
     co2 stored:
       unit: Mt
       unit_conversion: 1_000_000
@@ -173,6 +176,7 @@ plotting:
       branch_sizes:
       - 5
       - 2
+      branch_color: "#f2385a"
     urban central heat:
       unit: TWh
       unit_conversion: 1_000_000
@@ -187,6 +191,7 @@ plotting:
       - 300
       - 100
       branch_sizes:
+      branch_color: "#d15959"
     methanol:
       unit: TWh
       unit_conversion: 1_000_000
@@ -201,6 +206,7 @@ plotting:
       - 20
       - 10
       branch_sizes:
+      branch_color: "#FF7B00"
     NH3:
       unit: TWh
       unit_conversion: 1_000_000
@@ -215,6 +221,7 @@ plotting:
       - 20
       - 10
       branch_sizes:
+      branch_color: "#46caf0"
     biogas:
       unit: TWh
       unit_conversion: 1_000_000
@@ -229,6 +236,7 @@ plotting:
       - 100
       - 50
       branch_sizes:
+      branch_color: "#e3d37d"
     solid biomass:
       unit: TWh
       unit_conversion: 1_000_000
@@ -243,6 +251,7 @@ plotting:
       - 100
       - 50
       branch_sizes:
+      branch_color: "#baa741"
     oil:
       unit: TWh
       unit_conversion: 1_000_000
@@ -257,6 +266,7 @@ plotting:
       - 200
       - 100
       branch_sizes:
+      branch_color: "#c9c9c9"
     kerosene for aviation:
       unit: TWh
       unit_conversion: 1_000_000
@@ -271,6 +281,7 @@ plotting:
       - 200
       - 100
       branch_sizes:
+      branch_color: "#a1ffe6"
     steel:
       unit: Mt
       unit_conversion: 1_000_000
@@ -285,6 +296,7 @@ plotting:
       - 300
       - 100
       branch_sizes:
+      branch_color: "#545454"
     hbi:
       unit: Mt
       unit_conversion: 1_000_000
@@ -299,6 +311,7 @@ plotting:
       - 300
       - 100
       branch_sizes:
+      branch_color: "#bf13a0"
 
   nice_names:
     OCGT: "Open-Cycle Gas"
@@ -444,7 +457,7 @@ plotting:
     biomass to liquid CC: '#50e650'
     unsustainable solid biomass: '#998622'
     unsustainable bioliquids: '#32CD32'
-    electrobiofuels: 'red'
+    electrobiofuels: '#32CD32'
     BioSNG: '#123456'
     BioSNG CC: '#45233b'
     solid biomass to hydrogen: '#654321'
@@ -666,7 +679,7 @@ plotting:
     waste CHP: '#e3d37d'
     waste CHP CC: '#e3d3ff'
     non-sequestered HVC: '#8f79b5'
-    HVC to air: 'k'
+    HVC to air: '#888888'
     import H2: '#db8ccd'
     import gas: '#f7a572'
     import NH3: '#e2ed74'
